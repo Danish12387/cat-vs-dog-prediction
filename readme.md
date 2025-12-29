@@ -8,7 +8,8 @@ The model is trained from scratch using TensorFlow/Keras and follows a standard 
 ---
 
 ## 🚀 Live Demo
-👉 **Streamlit App:**  
+👉 **Streamlit App:**
+https://cat-vs-dog-prediction.streamlit.app/
 
 ---
 
@@ -28,3 +29,4 @@ The model is trained from scratch using TensorFlow/Keras and follows a standard 
 - **Pillow (PIL)**
 
 - **Streamlit**
+
