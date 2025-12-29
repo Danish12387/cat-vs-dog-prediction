@@ -9,7 +9,6 @@ The model is trained from scratch using TensorFlow/Keras and follows a standard 
 
 ## 🚀 Live Demo
 👉 **Streamlit App:**  
-https://handwritten-digit-recognition-using-deap-learning-mnit.streamlit.app/
 
 ---
 
@@ -27,4 +26,5 @@ https://handwritten-digit-recognition-using-deap-learning-mnit.streamlit.app/
 - **TensorFlow / Keras**
 - **NumPy**
 - **Pillow (PIL)**
+
 - **Streamlit**
